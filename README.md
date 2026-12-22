@@ -1,3 +1,6 @@
+> **独立维护 / Independently maintained:** 本仓库是 Motiquies 组织的发布资产镜像，继续维护以承载锁定素材与历史快照；说明见[迁移协作仓库整合说明](https://github.com/Motiquies/Motiquies-OpenSource/blob/main/docs/MIGRATION-REPO-INTEGRATION.md)。  
+> This repository is the Motiquies organization release asset mirror and continues to be maintained for locked assets and historical snapshots.
+
 # Motiquies release assets
 
 This repository stores binary assets and full historical snapshots referenced by the text-only Motiquies repositories. Source code, locks and documentation stay in the corresponding repositories.
